@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+</head>
+<body>
+    <h1>Registration Form</h1>
+    <form method="post" action="register.php">
+        <h2>Register</h2>
+        <div>
+            <label for="FirstName">First Name:</label>
+            <br>
+            <input type="text" name="firstName" id="firstName" required>
+        </div>
+        <br>
+        <div>
+            <label for="LastName">Last Name:</label>
+            <br>
+            <input type="text" name="lastName" id="lastName" required>
+        </div>
+        <br>
+        <div>
+            <label for="password">Password:</label>
+            <br>
+            <input type="password" name="password" id="password" required>
+        </div>
+        <br>
+        <div>
+            <label for="Re_type Password">Re-type Password:</label>
+            <br>
+            <input type="password" name="Re_type Password" id="Re_type Password" required>
+        </div>
+        <br>
+        <div>
+            <label for="Contact">Contact:</label>
+            <br>
+            <input type="text" name="contact" id="contact" required>
+        </div>
+        <br>
+        <div>
+            <label for="Gender">Gender:</label>
+            <br>
+           <select name="Male" id="Male">
+                <option value="Male">Male</option>
+                <option value="Female">Female</option>
+                <option value="Other">Other</option>
+            </select>
+        </div>
+        <br>
+        <button type="submit">Submit</button>
+    
+</body>
+</html>
